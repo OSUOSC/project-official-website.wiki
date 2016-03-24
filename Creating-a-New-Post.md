@@ -1,6 +1,6 @@
 execute the following script to automate the process:
   ```bash
-    ./_helpers/new-post.sh
+    ruby _helpers/newPost.rb
   ```
   
   **Posts that do not follow this template will be rejected**
